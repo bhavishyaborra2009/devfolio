@@ -10,4 +10,4 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 [https://bhavishyaborra2009.github.io/devfolio/](https://bhavishyaborra2009.github.io/devfolio/)
 
-To publish or update the site, push the repository to GitHub, then go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, and save. GitHub Pages will publish the site at the URL above.
+GitHub Pages currently publishes the `portfolio/site-build` branch from `/(root)` while the portfolio pull request is under review. After merging the pull request, change the Pages source to `main` and `/(root)` in **Settings → Pages**.
