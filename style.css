@@ -1,183 +1,279 @@
-
-/* =========================
-   Colour + Type System
-   ========================= */
-
 :root {
-    --brand: #2563eb;
-    --ink: #172033;
-    --background: #f5f7fb;
-    --white: #ffffff;
+  color-scheme: light;
+  --brand: #187c68;
+  --ink: #172a27;
+  --paper: #f5f6f1;
+  --muted: #64736e;
+  --line: #dce3dc;
+  --white: #fff;
 }
 
-
-/* =========================
-   Basic Styles
-   ========================= */
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    color: var(--ink);
-    background-color: var(--background);
-    line-height: 1.6;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 4px;
 }
 
 .container {
-    width: min(90%, 1100px);
-    margin: 0 auto;
+  width: min(100% - 2.5rem, 1080px);
+  margin-inline: auto;
 }
 
-
-/* =========================
-   Header
-   ========================= */
-
-header {
-    background-color: var(--white);
-    border-bottom: 1px solid #ddd;
+.site-header {
+  border-bottom: 1px solid var(--line);
 }
 
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding: 20px 0;
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding-block: 1rem;
 }
 
-header h1 {
-    margin: 0;
-    color: var(--brand);
-    font-size: 1.5rem;
+.wordmark {
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  text-decoration: none;
 }
 
-
-/* =========================
-   Navigation
-   ========================= */
+.wordmark span,
+.intro h1 span {
+  color: var(--brand);
+}
 
 nav {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
 }
 
-nav a {
-    color: var(--ink);
-    text-decoration: none;
-    font-weight: bold;
+.site-header nav a,
+.contact-links a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
 }
 
-nav a:hover {
-    color: var(--brand);
+.site-header nav a:hover,
+.contact-links a:hover {
+  color: var(--brand);
 }
 
-
-/* =========================
-   Sections
-   ========================= */
-
-section {
-    padding: 60px 0;
+.intro {
+  padding-block: 5.5rem 5rem;
 }
 
-h2 {
-    margin-top: 0;
-    color: var(--brand);
+.intro-content {
+  max-width: 760px;
 }
 
+.eyebrow,
+.project-number {
+  margin: 0 0 0.8rem;
+  color: var(--brand);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
 
-/* =========================
-   Projects - CSS Grid
-   ========================= */
+.intro h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 12vw, 5.5rem);
+  letter-spacing: -0.075em;
+  line-height: 1.05;
+}
+
+.intro-copy {
+  max-width: 610px;
+  margin: 1.5rem 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.projects-section {
+  padding-block: 4rem 5.5rem;
+  background: var(--white);
+}
+
+.section-heading {
+  margin-bottom: 1.75rem;
+}
+
+.section-heading h2,
+footer h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
 
 .project-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
 }
 
 .project-card {
-    background-color: var(--white);
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #ddd;
+  display: flex;
+  min-height: 225px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--paper);
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand);
+}
+
+.project-number {
+  margin-bottom: 1rem;
+  font-size: 0.68rem;
 }
 
 .project-card h3 {
-    margin-top: 0;
+  margin: 0;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.project-card p:not(.project-number) {
+  margin: 0.5rem 0 1.25rem;
+  color: var(--muted);
 }
 
 .project-card a {
-    color: var(--brand);
-    font-weight: bold;
-    text-decoration: none;
+  margin-top: auto;
+  color: var(--brand);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .project-card a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
-
-
-/* =========================
-   Footer
-   ========================= */
 
 footer {
-    background-color: var(--ink);
-    color: var(--white);
-    padding: 40px 0;
-    text-align: center;
+  padding-block: 3.5rem 1.5rem;
+  background: var(--ink);
+  color: var(--white);
 }
 
-footer h2 {
-    color: var(--white);
+.footer-inner {
+  display: grid;
+  gap: 1.5rem;
+}
+
+footer .eyebrow {
+  color: #83c8b3;
 }
 
 .contact-links {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.6rem 1.5rem;
 }
 
 .contact-links a {
-    color: var(--white);
-    text-decoration: none;
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
 }
 
-.contact-links a:hover {
-    color: var(--brand);
+.copyright {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid #3a4b46;
+  color: #b5c1bb;
+  font-size: 0.8rem;
 }
-
-
-/* =========================
-   Responsive Images
-   ========================= */
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-
-/* =========================
-   Desktop Breakpoint
-   ========================= */
 
 @media (min-width: 700px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    padding-block: 1.25rem;
+  }
 
-    .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .intro {
+    padding-block: 8rem 7rem;
+  }
 
-    section {
-        padding: 80px 0;
-    }
+  .projects-section {
+    padding-block: 5.5rem 7rem;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .project-card {
+    padding: 2rem;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+
+  .copyright {
+    grid-column: 1 / -1;
+  }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

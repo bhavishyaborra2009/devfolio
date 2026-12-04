@@ -1,107 +1,84 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Borra Bhavishya is a computer science student building thoughtful web experiences."
+    >
     <title>Borra Bhavishya | Developer Portfolio</title>
-
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <header>
-        <div class="container">
-            <h1>Borra Bhavishya</h1>
-
-            <nav>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </div>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#top" aria-label="Borra Bhavishya, home">BB<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
+    <main id="top">
+      <section class="intro" id="about">
+        <div class="container intro-content">
+          <p class="eyebrow">Computer science student · Aspiring developer</p>
+          <h1>Hi, I’m <span>Bhavishya.</span></h1>
+          <p class="intro-copy">
+            I’m a B.Tech CSE (AIFT) student at SRM University AP, curious about
+            AI, technology, and solving real-world problems. I’m building my
+            programming and web development skills one project at a time.
+          </p>
+          <a class="text-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
 
-    <main>
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2>Things I’ve built</h2>
+          </div>
 
-        <section id="about">
-            <div class="container">
-                <h2>About Me</h2>
+          <div class="project-grid">
+            <article class="project-card">
+              <p class="project-number">01 / WEB APP</p>
+              <h3>Plant Doctor</h3>
+              <p>A beginner-friendly web app for exploring possible causes of unhealthy plants.</p>
+              <a href="https://github.com/bhavishyaborra2009/plant-doctor">
+                View project <span aria-hidden="true">↗</span>
+              </a>
+            </article>
 
-                <p>
-                    Hi, I'm Borra Bhavishya, a B.Tech CSE AIFT student
-                    at SRM University AP. I am interested in AI,
-                    technology, problem solving, and learning new things.
-                    I am currently building my programming and web
-                    development skills.
-                </p>
-            </div>
-        </section>
-
-
-        <section id="projects">
-            <div class="container">
-                <h2>My Projects</h2>
-
-                <div class="project-grid">
-
-                    <article class="project-card">
-                        <h3>Plant Doctor</h3>
-
-                        <p>
-                            A beginner-friendly web application that helps
-                            users understand possible causes of unhealthy
-                            plants.
-                        </p>
-
-                        <a href="#" target="_blank">View Project</a>
-                    </article>
-
-
-                    <article class="project-card">
-                        <h3>Web Development Project</h3>
-
-                        <p>
-                            A small responsive website created while learning
-                            HTML, CSS, Flexbox, Grid, and responsive design.
-                        </p>
-
-                        <a href="#" target="_blank">View Project</a>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
+            <article class="project-card">
+              <p class="project-number">02 / PORTFOLIO</p>
+              <h3>My developer portfolio</h3>
+              <p>A responsive, single-page introduction to my work and what I’m learning.</p>
+              <a href="https://github.com/bhavishyaborra2009/devfolio">
+                View source <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
 
-
     <footer id="contact">
-        <div class="container">
-            <h2>Contact Me</h2>
-
-            <div class="contact-links">
-                <a href="mailto:your-bhavishyaborra2009@gmail.com">
-                    Email
-                </a>
-
-                <a href="https://github.com/bhavishyaborra2009" target="_blank">
-                    GitHub
-                </a>
-
-                <a href="https://www.linkedin.com/in/bhavishyaborra2009/" target="_blank">
-                    LinkedIn
-                </a>
-            </div>
-
-            <p>© 2026 Borra Bhavishya. All rights reserved.</p>
+      <div class="container footer-inner">
+        <div>
+          <p class="eyebrow">Have a project in mind?</p>
+          <h2>Let’s connect.</h2>
         </div>
+        <nav class="contact-links" aria-label="Contact links">
+          <a href="mailto:bahvishyaborra2009@gmail.com">Email <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/bhavishyaborra2009">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/bhavishyaborra2009/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </nav>
+        <p class="copyright">© 2026 Borra Bhavishya</p>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
-```
